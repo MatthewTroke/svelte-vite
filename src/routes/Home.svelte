@@ -1,0 +1,1 @@
+<div>This should render when going to /</div>
